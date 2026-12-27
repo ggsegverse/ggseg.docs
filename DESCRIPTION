@@ -12,7 +12,7 @@ Description: Shared pkgdown template providing consistent branding across all
     JetBrains Mono), dark-mode support, and a custom footer linking back to the
     ggsegverse website.
 License: MIT + file LICENSE
-URL: https://github.com/ggsegverse/ggseg.docs
+URL: https://ggsegverse.github.io/ggseg.docs/, https://github.com/ggsegverse/ggseg.docs
 BugReports: https://github.com/ggsegverse/ggseg.docs/issues
 Imports:
     yaml
