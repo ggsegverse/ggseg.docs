@@ -8,7 +8,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/ggsegverse/ggseg.docs/blob/ci/pkgdown/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/ggsegverse/ggseg.docs/blob/main/DESCRIPTION)
 
 Mowinckel A (2026). *ggseg.docs: pkgdown Template for the ggsegverse
 Ecosystem*. R package version 1.0.1,
