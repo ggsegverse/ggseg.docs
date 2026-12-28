@@ -1,6 +1,13 @@
 template:
   bootstrap: 5
   light-switch: true
+  # pkgdown prefers logo.svg for og:image when a package ships one, but
+  # X, Slack, LinkedIn and Discord all refuse SVG previews, so those
+  # packages get no card at all. Pin it to the PNG every package has.
+  opengraph:
+    image:
+      src: logo.png
+      alt: The package's ggsegverse hex logo
   includes:
     before_title: >
       <a href="https://ggsegverse.github.io">
